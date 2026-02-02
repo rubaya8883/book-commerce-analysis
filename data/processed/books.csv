@@ -1,0 +1,756 @@
+book_id,title,author_id,category_id,supplier_id,user_rating,reviews,price
+1,1984,1,1,5,4.7,72441,7.48
+2,George Orwell,1,1,5,4.7,72441,7.48
+3,11/22/63: A Novel,3,1,5,4.7,3115,16.43
+4,Doctor Sleep: A Novel,3,1,4,4.7,23805,16.0
+5,"Full Dark, No Stars",3,1,6,4.6,3418,19.59
+6,Joyland (Hard Case Crime),3,1,2,4.6,10723,9.66
+7,Revival: A Novel,3,1,1,4.3,11359,23.3
+8,The Institute: A Novel,3,1,4,4.7,33465,14.67
+9,The Outsider: A Novel,3,1,1,4.6,25395,14.89
+10,Under the Dome: A Novel,3,1,6,4.4,9110,31.61
+11,1Q84: A novel,5,1,5,4.4,4649,21.99
+12,A Dance with Dragons (A Song of Ice and Fire),9,1,1,4.5,17252,24.31
+13,A Game of Thrones / A Clash of Kings / A Storm of Swords / A Feast of Crows / A Dance with Dragons,9,1,4,4.7,33321,25.64
+14,The World of Ice & Fire: The Untold History of Westeros and the Game of Thrones,9,1,5,4.8,7640,53.99
+15,A Day in the Sun (Disney Frozen) (Pictureback(R)),10,1,4,4.6,734,3.99
+16,A Gentleman in Moscow: A Novel,11,1,2,4.6,50209,14.48
+17,A Long Walk to Water: Based on a True Story,14,1,1,4.7,16131,6.78
+18,A Man Called Ove: A Novel,15,1,2,4.7,56988,7.63
+19,"A Memory of Light (Wheel of Time, Book 14) (Wheel of Time, 14)",16,1,2,4.8,13061,19.81
+20,"The Gathering Storm (Wheel of Time, Book 12)",16,1,6,4.8,6337,19.81
+21,"Towers of Midnight (Wheel of Time, Book Thirteen)",16,1,1,4.8,7325,21.49
+22,A Time for Mercy (Jake Brigance),20,1,7,4.6,77697,13.0
+23,Camino Island: A Novel,20,1,5,4.3,23620,13.49
+24,Ford County: Stories,20,1,1,4.4,4306,11.3
+25,Gray Mountain: A Novel,20,1,3,4.1,28293,16.21
+26,Rogue Lawyer: A Novel,20,1,3,4.2,17686,13.32
+27,Sycamore Row (Jake Brigance),20,1,2,4.6,36455,14.61
+28,The Associate,20,1,3,4.4,3826,11.95
+29,The Confession: A Novel,20,1,4,4.4,7914,9.35
+30,The Guardians: A Novel,20,1,3,4.5,35843,13.73
+31,The Litigators,20,1,6,4.5,11507,19.0
+32,The Racketeer,20,1,7,4.4,24614,20.15
+33,The Reckoning: A Novel,20,1,3,4.2,21594,15.4
+34,The Rooster Bar,20,1,6,4.2,15394,12.75
+35,The Whistler,20,1,1,4.4,42265,24.5
+36,A Visit from the Goon Squad,21,1,5,4.0,4365,11.59
+37,A Wrinkle in Time (Time Quintet),22,1,3,4.6,12524,8.49
+38,All the Light We Cannot See,31,1,4,4.6,67291,18.98
+39,Allegiant,32,1,5,3.9,24591,12.04
+40,Divergent,32,1,1,4.7,9701,8.0
+41,Divergent / Insurgent,32,1,7,4.6,19457,15.99
+42,Divergent / Insurgent / Allegiant,32,1,5,4.7,3064,62.5
+43,American Assassin: A Thriller (A Mitch Rapp Novel),35,1,2,4.6,8352,18.47
+44,Pursuit of Honor,35,1,4,4.7,3525,9.31
+45,American Dirt (Oprah's Book Club): A Novel,36,1,5,4.6,109386,12.77
+46,An Echo in the Bone (Outlander),39,1,3,4.8,16893,28.99
+47,Go Tell the Bees That I Am Gone: A Novel (Outlander),39,1,5,4.7,54522,18.0
+48,And the Mountains Echoed,40,1,1,4.4,17303,12.33
+49,The Overton Window ,41,1,1,4.6,1311,15.0
+50,Atlas Shrugged,44,1,1,4.5,14137,17.99
+51,The Gifts of Imperfection: Let Go of Who You Think You're Supposed to Be and Embrace Who You Are,45,1,3,4.7,29674,6.92
+52,Ultimate Sticker Book: Frozen: More Than 60 Reusable Full-Color Stickers,49,1,1,4.6,4838,6.99
+53,Bared to You,51,1,5,4.4,14707,8.78
+54,"Reflected in You (Crossfire, Book 2)",51,1,4,4.6,12620,17.0
+55,Before We Were Yours: A Novel,55,1,3,4.7,41193,12.63
+56,Beneath a Scarlet Sky: A Novel,58,1,3,4.7,66012,13.46
+57,Big Little Lies,60,1,4,4.6,32079,9.94
+58,Big Shot Diary of a Wimpy Kid Book 16,61,1,1,4.9,20445,7.49
+59,"Cabin Fever (Diary of a Wimpy Kid, Book 6)",61,1,7,4.8,11127,7.94
+60,Diary of a Wimpy Kid #10: Old School,61,1,4,4.8,14243,8.78
+61,Diary of a Wimpy Kid #11: Double Down,61,1,1,4.8,14027,14.25
+62,Diary of a Wimpy Kid #13: Meltdown,61,1,6,4.8,20281,11.63
+63,Diary of a Wimpy Kid Do-it-yourself Book,61,1,4,4.8,9371,21.98
+64,"Diary of a Wimpy Kid, Book 1",61,1,6,4.8,16590,16.97
+65,"Diary of a Wimpy Kid: Hard Luck, Book 8",61,1,4,4.8,12470,13.85
+66,Diary of a Wimpy Kid: The Long Haul,61,1,2,4.8,13520,11.99
+67,"Dog Days (Diary of a Wimpy Kid, Book 4) (Volume 4)",61,1,3,4.7,7979,11.6
+68,The Deep End (Diary of a Wimpy Kid Book 15),61,1,1,4.9,44139,7.38
+69,The Getaway,61,1,2,4.8,17169,9.89
+70,"The Third Wheel (Diary of a Wimpy Kid, Book 7)",61,1,6,4.7,12521,13.95
+71,"The Ugly Truth (Diary of a Wimpy Kid, Book 5)",61,1,6,4.8,10589,11.71
+72,Wrecking Ball (Diary of a Wimpy Kid Book 14),61,1,7,4.9,18630,8.96
+73,"Breaking Dawn (The Twilight Saga, Book 4)",68,1,1,4.7,16912,14.3
+74,Eclipse (Twilight Sagas),68,1,1,4.7,12771,23.9
+75,Eclipse (Twilight),68,1,1,4.7,12771,19.62
+76,Midnight Sun,68,1,5,4.8,81203,19.99
+77,New Moon (The Twilight Saga),68,1,2,4.7,12329,17.56
+78,The Host,68,1,7,4.6,9715,20.58
+79,The Short Second Life of Bree Tanner: An Eclipse Novella (The Twilight Saga),68,1,4,4.7,6165,10.59
+80,The Twilight Saga Collection,68,1,5,4.7,6100,58.9
+81,"Twilight (The Twilight Saga, Book 1)",68,1,6,4.7,22103,15.49
+82,Bring Up the Bodies,69,1,4,4.5,8622,27.99
+83,Wolf Hall,69,1,2,4.1,10808,34.23
+84,"Brown Bear, Brown Bear, What Do You See?",70,1,6,4.9,47273,4.55
+85,Chicka Chicka Boom Boom (Board Book),70,1,5,4.9,33598,4.59
+86,"Carson Dellosa First Words Flash Cards, High Frequency Vocabulary Words and Picture for Preschool and Kindergarten, Sight Word Game for Toddlers Ages 4+ (54 Cards) Cards",76,1,3,4.8,49525,2.99
+87,Catching Fire (Hunger Games),78,1,2,4.7,32459,12.55
+88,Catching Fire (The Hunger Games),78,1,7,4.7,32459,9.49
+89,Mockingjay (The Hunger Games),78,1,6,4.6,37034,9.08
+90,The Ballad of Songbirds and Snakes (A Hunger Games Novel),78,1,3,4.7,50700,13.99
+91,The Hunger Games,78,1,1,4.7,42770,22.6
+92,The Hunger Games (Book 1),78,1,1,4.7,42770,11.69
+93,The Hunger Games Trilogy Boxed Set,78,1,2,4.8,27185,59.9
+94,Cloud Atlas,82,1,4,4.3,5824,11.99
+95,Crazy Rich Asians (Crazy Rich Asians Trilogy),86,1,5,4.4,11395,7.89
+96,Cutting for Stone,93,1,4,4.6,6790,12.0
+97,D&D Dungeon Master's Guide (Dungeons & Dragons Core Rulebook),94,1,2,4.9,26151,27.97
+98,D&D Monster Manual (Dungeons & Dragons Core Rulebook),94,1,2,4.9,22559,26.9
+99,D&D Player's Handbook (Dungeons & Dragons Core Rulebook),95,1,5,4.9,41390,22.95
+100,Xanathar's Guide to Everything (Dungeons & Dragons),95,1,3,4.9,20036,32.99
+101,Dead And Gone: A Sookie Stackhouse Novel (Sookie Stackhouse/True Blood),97,1,2,4.7,2790,11.74
+102,"Dead Reckoning (Sookie Stackhouse/True Blood, Book 11)",97,1,6,4.5,3567,9.99
+103,"Dead in the Family (Sookie Stackhouse/True Blood, Book 10)",97,1,2,4.6,3296,9.03
+104,"Deadlocked (Sookie Stackhouse/True Blood, Book 12)",97,1,3,4.5,4372,14.85
+105,From Dead to Worse (Sookie Stackhouse/True Blood),97,1,2,4.7,2080,7.99
+106,Sookie Stackhouse,97,1,3,4.7,995,82.15
+107,Sookie Stackhouse 8-copy Boxed Set (Sookie Stackhouse / Southern Vampire),97,1,4,4.7,1234,23.23
+108,Dear Zoo: A Lift-the-Flap Book,99,1,2,4.8,26373,5.0
+109,Diary of a Minecraft Zombie Book 1: A Scare of A Dare,104,1,6,4.7,12855,5.71
+110,Dog Man Unleashed: From the Creator of Captain Underpants (Dog Man #2),109,1,3,4.9,17069,1.17
+111,Dog Man and Cat Kid: From the Creator of Captain Underpants (Dog Man #4),109,1,7,4.9,15853,9.99
+112,Dog Man: A Tale of Two Kitties: From the Creator of Captain Underpants (Dog Man #3),109,1,2,4.9,16127,8.99
+113,Dog Man: Brawl of the Wild: From the Creator of Captain Underpants (Dog Man #6),109,1,6,4.9,18456,9.99
+114,Dog Man: Fetch-22: From the Creator of Captain Underpants (Dog Man #8),109,1,6,4.9,27986,7.76
+115,Dog Man: For Whom the Ball Rolls: From the Creator of Captain Underpants (Dog Man #7),109,1,5,4.9,23639,6.43
+116,Dog Man: Grime and Punishment: A Graphic Novel (Dog Man #9): From the Creator of Captain Underpants (9),109,1,7,4.9,43881,6.48
+117,Dog Man: Lord of the Fleas: From the Creator of Captain Underpants (Dog Man #5),109,1,1,4.9,15744,9.17
+118,Dog Man: Mothering Heights: A Graphic Novel (Dog Man #10): From the Creator of Captain Underpants (10),109,1,1,4.9,22723,6.62
+119,"Oh, the Places You'll Go!",111,1,4,4.9,42848,8.48
+120,"Oh, the Places You'll Go!Â Â ",111,1,5,4.9,42848,8.48
+121,What Pet Should I Get? (Classic Seuss),111,1,2,4.8,6169,8.73
+122,Dragons Love Tacos,112,1,2,4.8,15753,8.95
+123,"Dune (Dune Chronicles, Book 1)",114,1,7,4.7,64912,12.01
+124,Eleanor Oliphant Is Completely Fine: A Novel,120,1,1,4.5,59925,8.31
+125,Emotional Intelligence 2.0,121,1,1,4.5,10429,14.98
+126,Ender's Game (The Ender Quintet),123,1,3,4.6,18398,21.5
+127,Every Thing On It,124,1,4,4.9,1753,11.99
+128,The Giving Tree,124,1,1,4.9,27476,8.14
+129,"Everything, Everything",126,1,6,4.7,6977,8.49
+130,Explosive Eighteen: A Stephanie Plum Novel (Stephanie Plum Novels),127,1,7,4.6,4629,14.99
+131,Finger Lickin' Fifteen (A Stephanie Plum Novel) (Stephanie Plum Novels),127,1,6,4.6,3294,14.01
+132,Notorious Nineteen: A Stephanie Plum Novel,127,1,2,4.6,8075,14.76
+133,Sizzling Sixteen (Stephanie Plum Novels),127,1,5,4.6,3421,11.37
+134,Smokin' Seventeen (Stephanie Plum),127,1,4,4.6,3762,14.44
+135,Fahrenheit 451,129,1,7,4.6,34955,8.29
+136,Fall of Giants (The Century Trilogy),130,1,6,4.5,18702,16.98
+137,Winter of the World: Book Two of the Century Trilogy,130,1,3,4.6,18184,13.98
+138,Fantastic Beasts and Where to Find Them: The Original Screenplay (Harry Potter),131,1,1,4.7,9202,13.4
+139,"Harry Potter and the Cursed Child, Parts 1 & 2, Special Rehearsal Edition Script",131,1,3,4.3,43339,11.46
+140,Harry Potter and the Sorcerer's Stone,131,1,4,4.8,5120,6.98
+141,"Harry Potter and the Sorcerer's Stone: The Illustrated Edition (Harry Potter, Book 1)",131,1,6,4.9,21527,21.99
+142,The Casual Vacancy,131,1,7,3.4,10955,11.0
+143,Fifty Shades Darker,134,1,3,4.5,32887,13.99
+144,"Fifty Shades Freed: Book Three of the Fifty Shades Trilogy (Fifty Shades of Grey Series) (English Edition) (Fifty Shades Of Grey Series, 3)",134,1,7,4.5,32375,13.88
+145,"Fifty Shades Of Grey: Book One of the Fifty Shades Trilogy (Fifty Shades Of Grey Series, 1)",134,1,1,4.0,60233,13.99
+146,Fifty Shades Trilogy (Fifty Shades of Grey / Fifty Shades Darker / Fifty Shades Freed),134,1,2,4.6,38220,19.49
+147,"Grey: Fifty Shades of Grey as Told by Christian (Fifty Shades Of Grey Series, 4)",134,1,6,4.5,37799,12.76
+148,Freedom,143,1,1,4.0,2718,17.48
+149,Freedom: A Novel,143,1,5,4.0,2718,12.23
+150,Frozen (Little Golden Book),144,1,3,4.8,7183,5.91
+151,JOURNEY TO THE ICE P,144,1,6,4.6,1094,8.15
+152,Frozen: A Tale of Two Sisters,145,1,7,4.6,1123,4.99
+153,Game of Thrones Boxed Set: A Game of Thrones/A Clash of Kings/A Storm of Swords/A Feast for Crows,147,1,1,4.6,6354,54.98
+154,Giraffes Can't Dance,153,1,2,4.8,28447,6.9
+155,Go Set a Watchman: A Novel,156,1,2,3.7,18592,15.83
+156,To Kill a Mockingbird,156,1,6,4.8,68842,12.28
+157,Go the F**k to Sleep,157,1,6,4.8,20243,14.35
+158,Gone Girl,159,1,6,4.1,66978,15.47
+159,Goodnight Moon,163,1,7,4.9,24815,5.36
+160,"Goodnight, Goodnight Construction Site (Hardcover Books for Toddlers, Preschool Books for Kids)",164,1,3,4.9,20089,14.48
+161,Grumpy Monkey,168,1,5,4.8,22884,10.62
+162,Guess How Much I Love You,169,1,5,4.8,5890,13.95
+163,"Happy Ever After (Bride Quartet, Book 4)",173,1,7,4.7,2206,11.25
+164,Minecraft: Redstone Handbook: An Official Mojang Book,175,1,7,4.7,842,18.23
+165,Pokemon Deluxe Essential Handbook: The Need-to-Know Stats and Facts on Over 700 PokÃ©mon,175,1,7,4.7,5158,18.59
+166,PokÃ©mon Deluxe Essential Handbook: The Need-to-Know Stats and Facts on Over 700 PokÃ©mon,175,1,5,4.7,5158,33.9
+167,Harry Potter Paperback Box Set (Books 1-7),176,1,7,4.9,91629,38.86
+168,Harry Potter and the Chamber of Secrets: The Illustrated Edition (Illustrated) (2),176,1,1,4.9,13321,23.7
+169,"Harry Potter and the Goblet of Fire: The Illustrated Edition (Harry Potter, Book 4) (Illustrated edition) (4)",176,1,7,4.9,24882,21.52
+170,Harry Potter and the Prisoner of Azkaban: The Illustrated Edition (3),177,1,7,4.9,13883,20.19
+171,Hotel on the Corner of Bitter and Sweet,182,1,7,4.6,6239,13.49
+172,How to Catch a Mermaid,184,1,5,4.8,29836,5.23
+173,How to Catch a Unicorn,184,1,4,4.8,32100,5.22
+174,How to Tell If Your Cat Is Plotting to Kill You (The Oatmeal) (Volume 2),187,1,2,4.5,10687,7.07
+175,Humans,191,1,5,4.9,19238,17.5
+176,"I, Alex Cross",198,1,3,4.6,3242,9.8
+177,The President Is Missing: A Novel,198,1,2,4.4,23987,14.75
+178,If Animals Kissed Good Night,200,1,4,4.8,69538,4.14
+179,If I Stay,201,1,5,4.4,9994,9.99
+180,Inferno,203,1,1,4.2,35546,13.59
+181,Origin: A Novel (Robert Langdon),203,1,1,4.4,36238,13.39
+182,The Lost Symbol,203,1,4,4.4,16118,12.49
+183,Inheritance: Book IV (Inheritance Cycle),204,1,4,4.7,9010,15.0
+184,It Ends with Us: A Novel (1),207,1,4,4.7,169014,9.99
+185,Ugly Love: A Novel,207,1,7,4.7,82155,10.4
+186,Verity,207,1,1,4.6,163818,17.4
+187,It's Not Easy Being a Bunny (Beginner Books(R)),208,1,1,4.8,16885,7.03
+188,"Jesus Calling, Padded Hardcover, with Scripture references",212,1,5,4.9,31196,7.53
+189,Knock-Knock Jokes for Kids (Laugh-Out-Loud Jokes for Kids),219,1,2,4.5,5687,4.44
+190,LEGO NINJAGO: Character Encyclopedia,220,1,6,4.5,887,5.52
+191,"Last Week Tonight with John Oliver Presents A Day in the Life of Marlon Bundo (Better Bundo Book, LGBT Childrenâ€™s Book)",221,1,5,4.9,15015,16.99
+192,Let the Great World Spin: A Novel,226,1,5,4.3,1778,8.58
+193,Lilac Girls: A Novel (Woolsey-Ferriday),230,1,1,4.6,14875,10.05
+194,Little Bee: A Novel,231,1,6,4.2,1902,10.2
+195,Little Blue Truck,232,1,6,4.9,1958,9.99
+196,Little Fires Everywhere,233,1,6,4.5,56899,12.75
+197,Little Fires Everywhere: A Novel,233,1,1,4.5,56899,9.99
+198,Looking for Alaska,236,1,2,4.6,16845,8.99
+199,Paper Towns,236,1,6,4.4,10316,7.68
+200,The Fault in Our Stars,236,1,1,4.7,62088,9.82
+201,Turtles All the Way Down,236,1,4,4.6,11381,11.34
+202,Lord of the Flies,237,1,1,4.6,31815,5.99
+203,Love You Forever,239,1,7,4.9,53161,4.98
+204,"Magic Tree House Boxed Set, Books 1-4: Dinosaurs Before Dark, The Knight at Dawn, Mummies in the Morning, and Pirates Past Noon",241,1,4,4.8,19363,11.0
+205,"Magnus Chase and the Gods of Asgard, Book 1: The Sword of Summer (Magnus Chase and the Gods of Asgard, 1)",242,1,5,4.7,7465,11.46
+206,"Magnus Chase and the Gods of Asgard, Book 2 The Hammer of Thor (Magnus Chase and the Gods of Asgard, Book 2) (Magnus Chase and the Gods of Asgard, 2)",242,1,5,4.7,6468,9.09
+207,"Magnus Chase and the Gods of Asgard, Book 3 The Ship of the Dead (Magnus Chase and the Gods of Asgard, Book 3) (Magnus Chase and the Gods of Asgard, 3)",242,1,3,4.8,7021,11.21
+208,Percy Jackson and the Olympians 5 Book Paperback Boxed Set (w/poster) (Percy Jackson & the Olympians),242,1,2,4.9,36276,18.8
+209,Percy Jackson and the Olympians Paperback Boxed Set (Books 1-3),242,1,4,4.8,1223,18.9
+210,"The Battle of the Labyrinth (Percy Jackson and the Olympians, Book 4)",242,1,1,4.8,13936,7.99
+211,"The Blood of Olympus (The Heroes of Olympus, 5)",242,1,7,4.8,15170,11.49
+212,"The House of Hades (Heroes of Olympus, Book 4)",242,1,5,4.8,15237,12.2
+213,"The Last Olympian (Percy Jackson and the Olympians, Book 5)",242,1,1,4.8,14955,10.44
+214,"The Lost Hero (Heroes of Olympus, Book 1)",242,1,3,4.8,11549,14.53
+215,"The Mark of Athena (Heroes of Olympus, Book 3)",242,1,3,4.8,13958,11.26
+216,"The Red Pyramid (The Kane Chronicles, Book 1)",242,1,4,4.7,5025,10.61
+217,"The Serpent's Shadow (The Kane Chronicles, Book 3)",242,1,3,4.8,4883,12.58
+218,"The Son of Neptune (Heroes of Olympus, Book 2)",242,1,2,4.8,11657,9.99
+219,"The Throne of Fire (The Kane Chronicles, Book 2)",242,1,7,4.8,3821,13.91
+220,"The Trials of Apollo Book Two The Dark Prophecy (Trials of Apollo, 2)",242,1,3,4.8,8856,12.11
+221,"The Trials of Apollo, Book 1: The Hidden Oracle (Trials of Apollo, 1)",242,1,7,4.7,9969,11.29
+222,Me Before You: A Novel (Movie Tie-In),247,1,5,4.6,1224,18.98
+223,Minecraft: Essential Handbook,253,1,6,4.7,867,18.68
+224,Minecraft: The Complete Handbook Collection,253,1,4,4.8,1410,65.0
+225,Miss Peregrine's Home for Peculiar Children,254,1,3,4.5,13221,10.41
+226,Miss Peregrine's Home for Peculiar Children (Miss Peregrine's Peculiar Children),254,1,7,4.5,13221,9.89
+227,Norse Mythology,266,1,7,4.7,16852,15.1
+228,The Graveyard Book,266,1,6,4.7,7133,15.2
+229,Of Mice and Men,270,1,7,4.7,25434,9.99
+230,Olive Kitteridge,271,1,1,4.3,11519,8.77
+231,Orphan Train,275,1,4,4.6,25199,11.78
+232,People We Meet on Vacation,278,1,2,4.3,46725,9.98
+233,Pirate Latitudes: A Novel,280,1,1,4.3,2837,14.49
+234,Potty (Leslie Patricelli board books),281,1,1,4.7,12933,7.99
+235,Pride and Prejudice and Zombies,286,1,3,4.3,2047,9.78
+236,Project Hail Mary: A Novel,288,1,2,4.7,85206,17.32
+237,The Martian,288,1,1,4.7,51405,10.41
+238,Puppy Birthday to You! (Paw Patrol) (Little Golden Book),291,1,2,4.8,12981,4.02
+239,Push: A Novel,292,1,3,4.6,1477,23.95
+240,Ready Player One: A Novel,296,1,5,4.7,45965,11.0
+241,Ready Player Two: A Novel,296,1,5,4.3,39038,13.18
+242,Room,300,1,5,4.5,9750,10.43
+243,Rush Revere and the American Revolution: Time-Travel Adventures With Exceptional Americans,302,1,1,4.9,4504,9.99
+244,Rush Revere and the Brave Pilgrims: Time-Travel Adventures with Exceptional Americans (1),302,1,4,4.9,9349,10.25
+245,Rush Revere and the First Patriots: Time-Travel Adventures With Exceptional Americans (2),302,1,7,4.9,5033,9.99
+246,Safe Haven,304,1,7,4.7,10931,14.77
+247,The Best of Me,304,1,5,4.6,8837,18.89
+248,The Last Song,304,1,4,4.7,3597,13.99
+249,The Longest Ride,304,1,1,4.7,13380,16.25
+250,The Wish,304,1,3,4.7,35292,13.4
+251,Same Kind of Different As Me,306,1,4,4.7,4841,16.14
+252,Sarah's Key,309,1,6,4.6,4784,10.83
+253,South of Broad,318,1,3,4.5,2484,15.85
+254,Squirrel Seeks Chipmunk: A Modest Bestiary,320,1,7,4.1,935,12.92
+255,State of Wonder,322,1,5,4.2,3966,19.1
+256,Strange Planet (Strange Planet Series),324,1,3,4.9,16341,9.25
+257,The Alchemist,336,1,7,4.7,3816,25.0
+258,"The Alchemist, 25th Anniversary: A Fable About Following Your Dream",336,1,3,4.7,94750,13.29
+259,The Art of Racing in the Rain: A Novel,338,1,6,4.7,16418,9.8
+260,The Book Thief,343,1,7,4.7,34536,6.99
+261,The Book with No Pictures,346,1,3,4.8,16882,9.9
+262,"The Boy, the Mole, the Fox and the Horse",347,1,4,4.8,108231,10.35
+263,The Catcher in the Rye,351,1,1,4.5,30925,13.49
+264,The Catcher in the Rye,352,1,3,4.5,30926,8.99
+265,"The Cuckoo's Calling (A Cormoran Strike Novel, 1)",357,1,4,4.2,27919,16.68
+266,The Day the Crayons Came Home,359,1,5,4.9,5389,13.64
+267,The Day the Crayons Quit,359,1,4,4.8,19898,9.19
+268,The Elegance of the Hedgehog,361,1,5,4.2,3486,9.09
+269,"The Five Dysfunctions of a Team: A Leadership Fable, 20th Anniversary Edition",365,1,7,4.6,6296,20.72
+270,The Four Winds: A Novel,368,1,6,4.5,121007,13.79
+271,The Great Alone: A Novel,368,1,6,4.7,44690,14.4
+272,The Nightingale: A Novel,368,1,2,4.8,99932,16.26
+273,The Girl Who Kicked the Hornet's Nest (Millennium Trilogy),369,1,4,4.7,11051,11.93
+274,The Girl Who Played with Fire (Millennium Series),369,1,4,4.7,10693,11.12
+275,The Girl Who Played with Fire (Millennium),369,1,1,4.7,10693,22.8
+276,The Girl with the Dragon Tattoo (Millennium Series),369,1,3,4.5,15466,9.49
+277,The Girl on the Train,370,1,4,4.1,91515,12.28
+278,The Giver (Giver Quartet),371,1,5,4.7,26262,17.1
+279,"The Giver (Giver Quartet, 1)",371,1,1,4.7,26262,8.48
+280,The Going-To-Bed Book,373,1,5,4.8,15393,3.97
+281,The Goldfinch: A Novel (Pulitzer Prize for Fiction),374,1,7,4.0,42846,22.33
+282,The Grand Design,375,1,3,4.5,2790,15.99
+283,The Great Gatsby: The Only Authorized Edition,376,1,2,4.5,18656,6.79
+284,The Guernsey Literary and Potato Peel Pie Society,378,1,2,4.7,14884,10.42
+285,The Handmaid's Tale,379,1,6,4.4,60681,14.35
+286,The Testaments: The Sequel to The Handmaid's Tale,379,1,1,4.6,30465,14.99
+287,The Harbinger: The Ancient Mystery that Holds the Secret of America's Future,381,1,4,4.7,19005,9.49
+288,The Hate U Give,382,1,2,4.8,25140,10.4
+289,The Help,383,1,4,4.8,18068,12.14
+290,The Invention of Hugo Cabret,387,1,3,4.8,2654,13.03
+291,The Invention of Wings,388,1,2,4.7,19656,19.3
+292,The Invisible Life of Addie LaRue,389,1,2,4.5,57314,14.57
+293,The Lacuna: A Novel,392,1,3,4.3,1787,11.52
+294,The Land of Painted Caves: A Novel (Earth's Children),393,1,3,4.2,6293,22.79
+295,The Last Thing He Told Me: A Novel,395,1,4,4.3,113167,13.08
+296,The Legend of Zelda: Hyrule Historia,396,1,3,4.9,9588,32.0
+297,The Maze Runner (Book 1),402,1,3,4.6,15611,9.57
+298,The Midnight Library: A Novel,404,1,2,4.3,199570,13.29
+299,The One and Only Ivan,409,1,5,4.8,19881,11.8
+300,The Outsiders,410,1,2,4.8,30584,9.49
+301,The Overstory: A Novel,411,1,2,4.4,16428,14.29
+302,The Paris Wife: A Novel,412,1,5,4.4,5284,15.99
+303,The Perks of Being a Wallflower,414,1,2,4.7,23935,12.69
+304,The Pout-Pout Fish,417,1,1,4.9,23576,4.98
+305,The Seven Husbands of Evelyn Hugo: A Novel,428,1,3,4.6,125004,9.42
+306,The Shack: Where Tragedy Confronts Eternity,429,1,6,4.7,23392,13.4
+307,The Silent Patient,431,1,1,4.5,135163,12.99
+308,The Song of Achilles: A Novel,434,1,5,4.7,53798,10.34
+309,The Tattooist of Auschwitz: A Novel,438,1,7,4.7,55794,9.57
+310,The Time Traveler's Wife,439,1,2,4.5,6592,9.99
+311,The Underground Railroad (Pulitzer Prize Winner) (National Book Award Winner) (Oprah's Book Club): A Novel,443,1,6,4.5,21293,13.5
+312,The Unofficial Harry Potter Cookbook: From Cauldron Cakes to Knickerbocker Glory--More Than 150 Magical Recipes for Wizards and Non-Wizards Alike (Unofficial Cookbook),444,1,3,4.7,30623,9.99
+313,The Vanishing Half: A Novel,445,1,4,4.4,96412,12.32
+314,The Very Hungry Caterpillar,446,1,2,4.9,54008,4.93
+315,The Walking Dead: Compendium One,447,1,3,4.8,7562,27.49
+316,The White Tiger: A Novel,448,1,4,4.3,6013,10.79
+317,The Woman in the Window: A Novel,451,1,6,4.4,38250,14.18
+318,The Wonderful Things You Will Be,453,1,7,4.9,25148,8.55
+319,The Wonky Donkey,454,1,3,4.8,74725,5.28
+320,Then She Was Gone: A Novel,456,1,1,4.5,49979,8.09
+321,They Both Die at the End,458,1,1,4.6,32356,8.37
+322,Thirteen Reasons Why,464,1,3,4.5,13726,8.39
+323,U is for Undertow: A Kinsey Millhone Novel,474,1,7,4.6,2801,12.85
+324,Wacky Waving Inflatable Tube Guy (RP Minis),478,1,6,4.0,43030,11.66
+325,Watchmen,479,1,4,4.8,7746,33.99
+326,Water for Elephants: A Novel,480,1,2,4.5,4923,11.28
+327,We Were Liars,481,1,5,4.5,42287,5.98
+328,"What Should Danny Do? (The Power to Choose Series) (The Power to Choose, 1)",483,1,6,4.8,22169,11.89
+329,Where Do Diggers Sleep at Night? (Where Do...Series),487,1,7,4.8,13755,7.0
+330,Where the Crawdads Sing,489,1,2,4.8,344811,12.23
+331,Where the Wild Things Are,490,1,1,4.9,32044,13.2
+332,Where's Spot?,491,1,5,4.9,30989,5.0
+333,Who Moved My Cheese,494,1,3,4.6,16756,16.13
+334,Wonder,499,1,6,4.8,35698,9.67
+335,10-Day Green Smoothie Cleanse,2,2,5,4.7,32825,9.05
+336,10-Day Green Smoothie Cleanse: Lose Up to 15 Pounds in 10 Days!,2,2,1,4.7,32825,25.75
+337,12 Rules for Life: An Antidote to Chaos,4,2,6,4.8,58074,18.14
+338,41: A Portrait of My Father,6,2,1,4.7,2722,9.98
+339,Decision Points,6,2,3,4.6,2399,8.96
+340,"5,000 Awesome Facts (About Everything!)",7,2,7,4.8,19088,11.97
+341,A Bold Fresh Piece of Humanity,8,2,3,4.7,764,7.96
+342,Killing England: The Brutal Struggle for American Independence (Bill O'Reilly's Killing Series),8,2,2,4.8,5682,15.7
+343,Killing Jesus (Bill O'Reilly's Killing Series),8,2,4,4.5,13007,18.44
+344,Killing Kennedy: The End of Camelot,8,2,7,4.6,10410,17.68
+345,Killing Lincoln: The Shocking Assassination that Changed America Forever (Bill O'Reilly's Killing Series),8,2,3,4.7,10849,9.99
+346,Killing Reagan: The Violent Assault That Changed a Presidency (Bill O'Reilly's Killing Series),8,2,5,4.7,6646,19.39
+347,Killing the Rising Sun: How America Vanquished World War II Japan (Bill O'Reilly's Killing Series),8,2,2,4.8,11308,11.7
+348,The Lincoln Highway: A Novel,11,2,3,4.4,65403,17.49
+349,A Guide to the Project Management Body of Knowledge,12,2,3,4.4,726,24.33
+350,"A Higher Loyalty: Truth, Lies, and Leadership",13,2,1,4.7,8326,6.15
+351,A Patriot's History of the United States: From Columbus's Great Discovery to the War on Terror,17,2,2,4.7,577,44.5
+352,A Promised Land,18,2,1,4.9,125017,16.53
+353,Dreams from My Father: A Story of Race and Inheritance,18,2,3,4.7,7581,16.99
+354,A Stolen Life: A Memoir,19,2,3,4.7,6155,18.19
+355,The Judge's List: A Novel (The Whistler),20,2,3,4.5,69642,13.55
+356,"Act Like a Lady, Think Like a Man: What Men Really Think About Love, Relationships, Intimacy, and Commitment",23,2,4,4.6,7043,20.45
+357,Adult Coloring Book: Stress Relieving Animal Designs,25,2,1,4.6,3924,7.99
+358,Adult Coloring Book: Stress Relieving Patterns,25,2,1,4.5,4253,6.91
+359,"Adult Coloring Books: A Coloring Book for Adults Featuring Mandalas and Henna Inspired Flowers, Animals, and Paisley Patterns",26,2,6,4.5,3138,8.49
+360,Against All Grain: Delectable Paleo Recipes To Eat Well And Feel Great,27,2,1,4.7,3350,20.0
+361,Air Fryer Cookbook: 600 Effortless Air Fryer Recipes for Beginners and Advanced Users,28,2,4,4.4,37006,10.9
+362,"Al Franken, Giant of the Senate",29,2,5,4.7,3872,12.97
+363,Alexander Hamilton,30,2,3,4.8,19082,9.94
+364,Grant,30,2,3,4.8,8610,19.95
+365,America Again: Re-becoming the Greatness We Never Weren't,33,2,1,4.3,604,15.84
+366,America the Beautiful: Rediscovering What Made This Nation Great,34,2,1,4.8,3826,10.61
+367,American Marxism,37,2,3,4.8,34627,12.52
+368,Liberty and Tyranny: A Conservative Manifesto,37,2,4,4.8,5036,9.93
+369,The Liberty Amendments: Restoring the American Republic,37,2,6,4.8,4052,17.36
+370,Unfreedom of the Press,37,2,6,4.9,9263,12.99
+371,American Sniper: The Autobiography of the Most Lethal Sniper in U.S. Military History,38,2,3,4.6,19371,14.26
+372,Arguing with Idiots: How to Stop Small Minds and Big Government,41,2,1,4.6,895,10.5
+373,"Broke: The Plan to Restore Our Trust, Truth and Treasure",41,2,6,4.5,531,9.07
+374,"Glenn Beck's Common Sense: The Case Against an Out-of-Control Government, Inspired by Thomas Paine",41,2,2,4.6,1421,5.91
+375,Artisan Bread in Five Minutes a Day: The Discovery That Revolutionizes Home Baking,42,2,7,4.7,2189,22.72
+376,Astrophysics for People in a Hurry,43,2,7,4.7,20795,9.49
+377,Atlas of the Heart: Mapping Meaningful Connection and the Language of Human Experience,45,2,7,4.8,15148,17.78
+378,"Daring Greatly: How the Courage to Be Vulnerable Transforms the Way We Live, Love, Parent, and Lead",45,2,4,4.8,11620,9.87
+379,The Gifts of Imperfection: Let Go of Who You Think You're Supposed to Be and Embrace Who You Are,45,2,4,4.7,29674,6.92
+380,Atomic Habits: An Easy & Proven Way to Build Good Habits & Break Bad Ones,46,2,2,4.8,84079,11.98
+381,"Autobiography of Mark Twain, Vol. 1",47,2,7,4.4,612,22.0
+382,Awesome Science Experiments for Kids: 100+ Fun STEM / STEAM Projects and Why They Work (Awesome STEAM Activities for Kids),48,2,7,4.7,14664,8.99
+383,Baby Touch and Feel: Animals,49,2,6,4.7,10680,5.67
+384,Balance (Angie's  Extreme Stress Menders),50,2,5,4.6,2270,11.95
+385,Barefoot Contessa Foolproof: Recipes You Can Trust: A Cookbook,52,2,1,4.8,2346,17.99
+386,"Barefoot Contessa, How Easy Is That?: Fabulous Recipes & Easy Tips",52,2,4,4.8,1371,15.79
+387,Cooking for Jeffrey: A Barefoot Contessa Cookbook,52,2,4,4.7,2405,15.9
+388,Make It Ahead: A Barefoot Contessa Cookbook,52,2,3,4.6,2226,17.4
+389,Modern Comfort Food: A Barefoot Contessa Cookbook,52,2,2,4.8,16897,18.78
+390,Becoming,53,2,2,4.8,123276,16.5
+391,"Becoming a Supple Leopard: Movement, Mobility, and Maintenance of the Human Animal",54,2,3,4.7,1483,35.47
+392,"Behind the Beautiful Forevers: Life, Death, and Hope in a Mumbai Undercity",56,2,7,4.3,3845,16.0
+393,Being Mortal: Medicine and What Matters in the End,57,2,5,4.8,19284,16.0
+394,Between the World and Me,59,2,7,4.7,20038,12.92
+395,Blackout: How Black America Can Make Its Second Escape from the Democrat Plantation,62,2,2,4.9,21603,15.15
+396,Blink: The Power of Thinking Without Thinking,63,2,7,4.5,8638,11.04
+397,"David and Goliath: Underdogs, Misfits, and the Art of Battling Giants",63,2,1,4.5,7251,16.6
+398,Outliers: The Story of Success,63,2,6,4.7,22209,15.84
+399,Talking to Strangers: What We Should Know about the People We Don't Know,63,2,1,4.5,15461,13.38
+400,The Tipping Point: How Little Things Can Make a Big Difference,63,2,6,4.4,5732,12.99
+401,What the Dog Saw: And Other Adventures,63,2,3,4.6,2143,23.65
+402,"Blowout: Corrupted Democracy, Rogue State Russia, and the Richest, Most Destructive Industry on Earth",64,2,3,4.8,8470,8.6
+403,Boomerang: Travels in the New Third World,65,2,6,4.5,1774,13.81
+404,Flash Boys,65,2,2,4.6,6241,16.73
+405,The Big Short: Inside the Doomsday Machine,65,2,4,4.7,5893,13.51
+406,Born to Run,66,2,7,4.7,5515,15.2
+407,"Born to Run: A Hidden Tribe, Superathletes, and the Greatest Race the World Has Never Seen",67,2,5,4.7,11833,15.66
+408,Chicka Chicka Boom Boom (Board Book),70,2,7,4.9,33724,4.59
+409,Burn After Writing,71,2,5,4.6,78273,6.99
+410,Burn After Writing (Pink),71,2,4,4.6,78273,6.99
+411,Call Us What We Carry: Poems,72,2,6,4.8,4525,13.58
+412,Change Sings: A Children's Anthem,72,2,7,4.9,4710,9.31
+413,The Hill We Climb: An Inaugural Poem for the Country,72,2,6,4.9,15565,8.72
+414,Calm the F*ck Down: An Irreverent Adult Coloring Book,73,2,3,4.6,21068,4.99
+415,Can't Hurt Me: Master Your Mind and Defy the Odds,74,2,6,4.8,60784,20.35
+416,Capital in the Twenty First Century,75,2,5,4.5,4573,19.38
+417,"Carson Dellosa First Words Flash Cards, High Frequency Vocabulary Words and Picture for Preschool and Kindergarten, Sight Word Game for Toddlers Ages 4+ (54 Cards) Cards",76,2,6,4.8,49404,2.99
+418,Caste (Oprah's Book Club): The Origins of Our Discontents,77,2,4,4.8,40983,14.34
+419,"Change Your Brain, Change Your Body: Use Your Brain to Get and Keep the Body You Have Always Wanted",79,2,5,4.5,853,14.3
+420,Chelsea Chelsea Bang Bang,80,2,2,4.4,1045,9.65
+421,Cleopatra: A Life,81,2,5,4.2,1586,12.0
+422,Cook Yourself Thin: Skinny Meals You Can Make in Minutes,83,2,6,4.3,888,10.95
+423,Cravings: Hungry for More: A Cookbook,84,2,7,4.8,6748,14.42
+424,Cravings: Recipes for All the Food You Want to Eat: A Cookbook,84,2,4,4.7,10707,14.42
+425,Crazy Love: Overwhelmed by a Relentless God,85,2,2,4.7,1920,16.48
+426,"Creative Coloring Inspirations: Art Activity Pages to Relax and Enjoy! (Design Originals) 30 Motivating & Creative Art Activities on High-Quality, Extra-Thick Perforated Pages that Won't Bleed Through",87,2,6,4.7,1797,9.99
+427,Creative Haven Creative Cats Coloring Book (Adult Coloring),88,2,3,4.8,5114,5.99
+428,Creative Haven Owls Coloring Book (Adult Coloring),88,2,5,4.7,5205,5.38
+429,"Crisis of Character: A White House Secret Service Officer Discloses His Firsthand Experience with Hillary, Bill, and How They Operate",89,2,1,4.2,7693,14.0
+430,"Crucial Conversations Tools for Talking When Stakes Are High, Second Edition",90,2,7,4.7,9891,20.97
+431,Crucial Conversations: Tools for Talking When Stakes are High,90,2,3,4.5,772,17.99
+432,Crystals for Beginners: The Guide to Get Started with the Healing Power of Crystals,91,2,6,4.8,36007,8.99
+433,"Culture of Corruption: Obama and His Team of Tax Cheats, Crooks, and Cronies",92,2,4,4.6,1094,9.06
+434,D&D Player's Handbook (Dungeons & Dragons Core Rulebook),95,2,4,4.9,45713,22.95
+435,"Daring Greatly: How the Courage to Be Vulnerable Transforms the Way We Live, Love, Parent, and Lead",96,2,7,4.8,2913,12.9
+436,Dead Wake: The Last Crossing of the Lusitania,98,2,3,4.6,11006,19.71
+437,"The Splendid and the Vile: A Saga of Churchill, Family, and Defiance During the Blitz",98,2,1,4.7,29763,14.9
+438,Decoded,100,2,4,4.7,1514,44.99
+439,"Delivering Happiness: A Path to Profits, Passion, and Purpose",101,2,2,4.6,3242,16.97
+440,Detailed Designs and Beautiful Patterns (Sacred Mandala Designs and Patterns Coloring Books for Adults),102,2,1,4.5,1060,4.72
+441,"Diagnostic and Statistical Manual of Mental Disorders, 5th Edition: DSM-5",103,2,6,4.7,12114,144.0
+442,Difficult Riddles For Smart Kids: 300 Difficult Riddles And Brain Teasers Families Will Love (Books for Smart Kids),105,2,1,4.6,28840,5.99
+443,Disloyal: A Memoir: The True Story of the Former Personal Attorney to President Donald J. Trump,106,2,2,4.6,32055,14.5
+444,"Divine Healing Hands: Experience Divine Power to Heal You, Animals, and Nature, and to Transform All Life (Soul Power)",107,2,5,4.6,153,23.95
+445,Tao I: The Way of All Life,107,2,1,4.3,88,27.57
+446,"Divine Soul Mind Body Healing and Transmission System: The Divine Way to Heal You, Humanity, Mother Earth, and All Universes",108,2,6,4.6,60,16.0
+447,"Soul Healing Miracles: Ancient and New Sacred Wisdom, Knowledge, and Practical Techniques for Healing the Spiritual, Mental, Emotional, and Physical Bodies",108,2,3,4.6,278,15.29
+448,Dover Creative Haven Art Nouveau Animal Designs Coloring Book (Creative Haven Coloring Books),110,2,7,4.6,2601,5.38
+449,"Dr. Seuss's Beginner Book Collection (Cat in the Hat, One Fish Two Fish, Green Eggs and Ham, Hop on Pop, Fox in Socks)",111,2,6,4.9,21311,26.47
+450,Drive: The Surprising Truth About What Motivates Us,113,2,5,4.5,5489,10.79
+451,"Eat Pray Love: One Woman's Search for Everything Across Italy, India and Indonesia",115,2,4,4.4,8494,9.27
+452,"Eat, Pray, Love: One Woman's Search for Everything Across Italy, India and Indonesia",115,2,6,4.4,8494,9.49
+453,Eat This Not That! Supermarket Survival Guide: The No-Diet Weight Loss Solution,116,2,4,4.5,929,10.76
+454,"Eat This, Not That! Thousands of Simple Food Swaps that Can Save You 10, 20, 30 Pounds--or More!",116,2,6,4.3,1158,14.97
+455,Eat to Live: The Amazing Nutrient-Rich Program for Fast and Sustained Weight Loss,117,2,3,4.5,9950,21.9
+456,"Eat to Live: The Amazing Nutrient-Rich Program for Fast and Sustained Weight Loss, Revised Edition",117,2,7,4.5,9950,12.99
+457,Educated: A Memoir,118,2,7,4.7,69406,13.0
+458,Elder Scrolls V: Skyrim: Prima Official Game Guide,119,2,2,4.6,1781,17.36
+459,Emotional Intelligence 2.0,121,2,6,4.5,10429,14.98
+460,"Enchanted Forest: An Inky Quest and Coloring book (Activity Books, Mindfulness and Meditation, Illustrated Floral Prints)",122,2,5,4.7,8106,12.15
+461,Lost Ocean: An Inky Adventure and Coloring Book for Adults,122,2,6,4.7,8066,14.95
+462,Secret Garden: An Inky Treasure Hunt and Coloring Book for Adults,122,2,7,4.7,15022,9.99
+463,Everybody Always: Becoming Love in a World Full of Setbacks and Difficult People,125,2,5,4.8,6586,11.29
+464,Extreme Ownership: How U.S. Navy SEALs Lead and Win (New Edition),128,2,7,4.8,26082,14.49
+465,Fear: Trump in the White House,132,2,4,4.5,10319,27.59
+466,Peril,132,2,7,4.6,20535,14.02
+467,Rage,132,2,3,4.6,34424,11.07
+468,"Fervent: A Woman's Battle Plan to Serious, Specific and Strategic Prayer",133,2,3,4.9,10074,11.89
+469,Fire and Fury: Inside the Trump White House,135,2,2,4.2,17292,9.29
+470,First 100 Animals,136,2,1,4.8,9440,5.99
+471,"First 100 Padded: Numbers, Colors, Shapes",136,2,7,4.8,7034,5.59
+472,First 100 Words: A Padded Board Book,136,2,3,4.7,35236,4.78
+473,First Little Readers Parent Pack: Guided Reading Level A: 25 Irresistible Books That Are Just the Right Level for Beginning Readers,137,2,1,4.7,27332,13.29
+474,Flash Cards: Sight Words,138,2,5,4.8,20825,2.88
+475,Food Rules: An Eater's Manual,139,2,6,4.5,2494,11.57
+476,In Defense of Food: An Eater's Manifesto,139,2,6,4.6,2701,10.98
+477,The Omnivore's Dilemma: A Natural History of Four Meals,139,2,2,4.6,3678,10.33
+478,For the Love: Fighting for Grace in a World of Impossible Standards,140,2,6,4.6,1862,10.4
+479,"Forks Over Knives: The Cookbook. A New York Times Bestseller: Over 300 Simple and Delicious Plant-Based Recipes to Help You Lose Weight, Be Healthier, and Feel Better Every Day",141,2,4,4.5,13075,9.79
+480,Forks Over Knives: The Plant-Based Way to Health. The #1 New York Times Bestseller,142,2,4,4.5,2800,8.69
+481,"Game Change: Obama and the Clintons, McCain and Palin, and the Race of a Lifetime",146,2,7,4.5,1358,7.92
+482,George Washington's Sacred Fire,148,2,3,4.6,612,29.22
+483,George Washington's Secret Six: The Spy Ring That Saved the American Revolution,149,2,6,4.7,6506,17.2
+484,Get Out of Your Head: Stopping the Spiral of Toxic Thoughts,150,2,6,4.7,21319,14.34
+485,Get What's Yours: The Secrets to Maxing Out Your Social Security (The Get What's Yours Series),151,2,2,4.2,3094,12.0
+486,Getting Things Done: The Art of Stress-Free Productivity,152,2,2,4.6,4736,24.95
+487,"Girl, Stop Apologizing: A Shame-Free Plan for Embracing and Achieving Your Goals",154,2,5,4.6,14255,9.98
+488,"Girl, Wash Your Face: Stop Believing the Lies About Who You Are So You Can Become Who You Were Meant to Be",154,2,3,4.6,27338,11.51
+489,"Gmorning, Gnight!: Little Pep Talks for Me & You",155,2,5,4.8,4789,10.99
+490,Hamilton: The Revolution,155,2,6,4.9,13105,23.69
+491,Going Rogue: An American Life,158,2,7,4.6,1572,9.99
+492,Good Days Start With Gratitude: A 52 Week Guide To Cultivate An Attitude Of Gratitude: Gratitude Journal,160,2,6,4.6,27824,6.99
+493,Good Vibes Coloring Book (Coloring is Fun) (Design Originals): 30 Beginner-Friendly & Relaxing Creative Art Activities; Positive Messages & Inspirational Quotes; Perforated Paper Resists Bleed Through,161,2,1,4.7,7275,8.08
+494,Good to Great: Why Some Companies Make the Leap and Others Don't,162,2,2,4.5,5803,16.5
+495,"Great by Choice: Uncertainty, Chaos, and Luck--Why Some Thrive Despite Them All (Good to Great, 5)",162,2,6,4.6,1281,11.55
+496,"Grain Brain: The Surprising Truth about Wheat, Carbs, and Sugar--Your Brain's Silent Killers",165,2,3,4.6,7763,9.64
+497,Greenlights,166,2,5,4.7,59400,15.35
+498,Grit: The Power of Passion and Perseverance,167,2,2,4.6,12517,13.63
+499,Guinness World Records 2012,170,2,3,4.6,489,12.94
+500,Guts: A Graphic Novel,171,2,7,4.8,13983,5.9
+501,Half the Sky: Turning Oppression into Opportunity for Women Worldwide,172,2,4,4.7,2194,10.97
+502,"Happy, Happy, Happy: My Life and Legacy as the Duck Commander",174,2,3,4.8,4798,13.15
+503,Harry Potter Coloring Book,175,2,7,4.8,10136,14.39
+504,Super Deluxe Essential Handbook (PokÃ©mon): The Need-to-Know Stats and Facts on Over 800 Characters,175,2,1,4.8,20986,17.07
+505,Heaven is for Real: A Little Boy's Astounding Story of His Trip to Heaven and Back,178,2,2,4.7,17368,10.24
+506,"Help, Thanks, Wow: The Three Essential Prayers",179,2,4,4.6,2022,13.0
+507,Hillbilly Elegy: A Memoir of a Family and Culture in Crisis,180,2,7,4.5,29400,12.45
+508,Homebody: A Guide to Creating Spaces You Never Want to Leave,181,2,1,4.8,10966,20.79
+509,Magnolia Table,181,2,7,4.8,32326,16.59
+510,"Magnolia Table, Volume 2: A Collection of Recipes for Gathering",181,2,5,4.9,26429,17.0
+511,How to Be an Antiracist,183,2,6,4.7,25333,13.51
+512,Stamped from the Beginning: The Definitive History of Racist Ideas in America (National Book Award Winner),183,2,4,4.8,11703,10.14
+513,"How to Do the Work: Recognize Your Patterns, Heal from Your Past, and Create Your Self",185,2,5,4.8,11486,16.46
+514,How to Draw 101 Animals (1),186,2,5,4.7,24653,4.99
+515,How to Win Friends & Influence People,188,2,1,4.7,79094,10.5
+516,Howard Stern Comes Again,189,2,6,4.5,7960,17.51
+517,Human Body Activity Book for Kids: Hands-On Fun for Grades K-3,190,2,1,4.7,20532,7.19
+518,Humans of New York,191,2,3,4.8,5377,15.38
+519,Humans of New York : Stories,191,2,6,4.9,5061,16.12
+520,"Hungry Girl 300 Under 300: 300 Breakfast, Lunch & Dinner Dishes Under 300 Calories",192,2,3,4.4,1156,20.25
+521,Hungry Girl: 200 Under 200: 200 Recipes Under 200 Calories,192,2,7,4.4,901,9.54
+522,"Hyperbole and a Half: Unfortunate Situations, Flawed Coping Mechanisms, Mayhem, and Other Things That Happened",193,2,3,4.7,7980,12.27
+523,"I Am Confident, Brave & Beautiful: A Coloring Book for Girls",194,2,2,4.8,32091,6.99
+524,I Am Malala: The Girl Who Stood Up for Education and Was Shot by the Taliban,195,2,6,4.6,9853,13.71
+525,I Love You to the Moon and Back,196,2,4,4.9,60075,4.31
+526,I've Loved You Since Forever,197,2,1,4.8,20854,10.38
+527,"IT'S ALL GOOD: Delicious, Easy Recipes That Will Make You Look Good and Feel Great",199,2,1,4.4,1418,24.78
+528,"In the Garden of Beasts: Love, Terror, and an American Family in Hitler's Berlin",202,2,2,4.5,7589,14.49
+529,"Inspiralized: Turn Vegetables into Healthy, Creative, Satisfying Meals: A Cookbook",205,2,1,4.4,3754,12.88
+530,Instant Pot Pressure Cooker Cookbook: 500 Everyday Recipes for Beginners and Advanced Users. Try Easy and Healthy Instant Pot Recipes.,206,2,5,4.4,13295,8.7
+531,It's Not Supposed to Be This Way: Finding Unexpected Strength When Disappointments Leave You Shattered,209,2,5,4.8,17297,23.55
+532,"Uninvited: Living Loved When You Feel Less Than, Left Out, and Lonely",209,2,2,4.7,9505,8.47
+533,Jacqueline Kennedy: Historic Conversations on Life with John F. Kennedy,210,2,5,4.4,669,13.08
+534,Jerusalem: A Cookbook,211,2,1,4.8,5149,19.39
+535,"Jesus Calling, Padded Hardcover, with Scripture references",212,2,2,4.9,31196,7.53
+536,Joshua Weissman: An Unapologetic Cookbook. #1 NEW YORK TIMES BESTSELLER,213,2,5,4.9,13892,17.93
+537,Just Mercy: A Story of Justice and Redemption,214,2,7,4.8,22860,7.87
+538,Kaplan GRE Premier 2014 with 6 Practice Tests: book + online + DVD + mobile,215,2,1,4.3,463,9.87
+539,Keep Sharp: Build a Better Brain at Any Age,216,2,2,4.7,11033,13.55
+540,Killers of the Flower Moon: The Osage Murders and the Birth of the FBI,217,2,3,4.6,21828,14.59
+541,Kitchen Confidential Updated Edition: Adventures in the Culinary Underbelly (P.S.),218,2,3,4.8,7513,8.99
+542,Knock-Knock Jokes for Kids (Laugh-Out-Loud Jokes for Kids),219,2,3,4.5,5687,4.44
+543,Laugh-Out-Loud Jokes for Kids,219,2,2,4.6,10751,4.99
+544,"Lean In: Women, Work, and the Will to Lead",222,2,7,4.5,8182,16.2
+545,"Option B: Facing Adversity, Building Resilience, and Finding Joy",222,2,1,4.5,3057,15.29
+546,"Learn to Read: A Magical Sight Words and Phonics Activity Workbook for Beginning Readers Ages 5-7: Reading Made Easy | Preschool, Kindergarten and 1st Grade",223,2,7,4.7,14809,6.99
+547,"Preschool Math Workbook for Toddlers Ages 2-4: Beginner Math Preschool Learning Book with Number Tracing and Matching Activities for 2, 3 and 4 year olds and kindergarten prep",223,2,3,4.7,16815,6.99
+548,Leonardo da Vinci,224,2,2,4.6,6541,17.91
+549,Steve Jobs,224,2,6,4.7,12780,17.33
+550,Let That Sh*t Go: A Journal for Leaving Your Bullsh*t Behind and Creating a Happy Life (Zen as F*ck Journals),225,2,7,4.7,28770,8.99
+551,Zen as F*ck (Zen as F*ck Journals),225,2,7,4.7,23862,13.49
+552,Lettering and Modern Calligraphy: A Beginner's Guide: Learn Hand Lettering and Brush Lettering,227,2,5,4.5,20363,6.99
+553,Life,228,2,5,4.6,4699,13.8
+554,Life Code: The New Rules for Winning in the Real World,229,2,7,4.4,3901,15.59
+555,The 20/20 Diet: Turn Your Weight Loss Vision Into Reality,229,2,7,4.0,8313,12.74
+556,Little Blue Truck board book,232,2,6,4.9,8204,8.22
+557,Live Free Or Die: America (and the World) on the Brink,234,2,5,4.8,24460,13.45
+558,Llama Llama Loves Camping,235,2,1,4.7,18042,4.99
+559,"Love Wins: A Book About Heaven, Hell, and the Fate of Every Person Who Ever Lived",238,2,2,4.4,2172,20.65
+560,MONEY Master the Game: 7 Simple Steps to Financial Freedom,240,2,1,4.6,10710,14.86
+561,Make Your Bed: Little Things That Can Change Your Life...And Maybe the World,243,2,6,4.7,29897,11.58
+562,Man's Search for Meaning,244,2,3,4.7,53306,11.99
+563,Man's Search for Meaning (OLD EDITION/OUT OF PRINT),244,2,4,4.7,53306,18.5
+564,Master Your Metabolism: The 3 Diet Secrets to Naturally Balancing Your Hormones for a Hot and Healthy Body!,245,2,7,4.3,929,9.79
+565,"Mastering the Art of French Cooking, Volume I: 50th Anniversary Edition: A Cookbook",246,2,4,4.8,7568,28.49
+566,Me: Elton John Official Autobiography,248,2,2,4.8,21207,14.71
+567,"Medical Medium Liver Rescue: Answers to Eczema, Psoriasis, Diabetes, Strep, Acne, Gout, Bloating, Gallstones, Adrenal Stress, Fatigue, Fatty Liver, Weight Issues, SIBO & Autoimmune Disease",249,2,6,4.7,10982,21.99
+568,Milk and Honey,250,2,6,4.7,46407,7.38
+569,The Sun and Her Flowers,250,2,1,4.8,16958,9.0
+570,Milk and Vine: Inspirational Quotes From Classic Vines,251,2,1,4.5,6305,7.99
+571,Mindset: The New Psychology of Success,252,2,3,4.6,13911,8.55
+572,Moonwalking With Einstein: The Art and Science of Remembering Everything,256,2,1,4.5,5965,13.58
+573,"My First Learn-to-Write Workbook: Practice for Kids with Pen Control, Line Tracing, Letters, and More!",257,2,5,4.8,77319,4.07
+574,My First Library : Boxset of 10 Board Books for Kids,258,2,3,4.6,62733,16.77
+575,"My First Toddler Coloring Book: Fun with Numbers, Letters, Shapes, Colors, and Animals! (Kids coloring activity books)",259,2,2,4.8,19071,4.22
+576,MyMathLab: Student Access Kit,260,2,2,4.2,4558,75.49
+577,Mystical Mandala Coloring Book (Dover Mandala Coloring Books),261,2,4,4.5,2944,3.99
+578,"National Geographic Kids Why?: Over 1,111 Answers to Everything",262,2,2,4.8,12922,12.98
+579,National Geographic Little Kids First Big Book of Why (National Geographic Little Kids First Big Books),263,2,4,4.8,17839,8.72
+580,Night (Night),264,2,1,4.7,8573,5.49
+581,No Easy Day: The Autobiography of a Navy Seal: The Firsthand Account of the Mission That Killed Osama Bin Laden,265,2,7,4.6,9676,16.89
+582,"Now, Discover Your Strengths: The revolutionary Gallup program that shows you how to develop your unique talents and strengths",267,2,3,3.5,771,17.89
+583,StrengthsFinder 2.0,267,2,1,4.1,7082,18.29
+584,Obama: An Intimate Portrait,268,2,1,4.9,10039,25.0
+585,ObamaCare Survival Guide: The Affordable Care Act and What It Means for You and Your Healthcare,269,2,3,3.8,1003,9.2
+586,On Tyranny: Twenty Lessons from the Twentieth Century,272,2,2,4.7,20340,6.38
+587,One Thousand Gifts: A Dare to Live Fully Right Where You Are,273,2,7,4.6,4514,17.12
+588,Open: An Autobiography,274,2,1,4.7,8639,15.71
+589,P is for Potty! (Sesame Street) (Lift-the-Flap),276,2,5,4.7,24942,5.72
+590,Paint by Sticker Kids: Unicorns & Magic: Create 10 Pictures One Sticker at a Time! Includes Glitter Stickers,277,2,4,4.8,18971,8.95
+591,Paint by Sticker Kids: Zoo Animals: Create 10 Pictures One Sticker at a Time!,277,2,3,4.8,21490,7.2
+592,People of Walmart Adult Coloring Book: Rolling Back Dignity,279,2,3,4.7,10544,10.99
+593,Practical Paleo: A Customized Approach to Health and a Whole-Foods Lifestyle,282,2,2,4.6,4391,14.5
+594,"Prayer Journal for Women: 52 Week Scripture, Devotional & Guided Prayer Journal",283,2,6,4.8,42410,9.95
+595,"Press Here (Interactive Book for Toddlers and Kids, Interactive Baby Book) (Press Here by Herve Tullet)",284,2,2,4.8,13598,13.48
+596,"Prevent And Reverse Heart Disease: The Revolutionary, Scientifically Proven, Nutrition-Based Cure",285,2,5,4.6,5774,16.2
+597,Principles: Life and Work,287,2,2,4.6,12018,16.29
+598,Proof of Heaven: A Neurosurgeon's Journey into the Afterlife,289,2,7,4.4,16915,12.79
+599,Publication Manual (OFFICIAL) 7th Edition of the American Psychological Association,290,2,6,4.8,28579,24.0
+600,"Publication Manual of the American Psychological Association, 6th Edition",290,2,6,4.5,12674,24.29
+601,Quiet: The Power of Introverts in a World That Can't Stop Talking,293,2,5,4.6,20015,16.65
+602,Quieting Your Heart: 6-Month Bible-Study Journal,294,2,5,4.5,1577,9.99
+603,Radical: Taking Back Your Faith from the American Dream,295,2,3,4.7,2727,9.21
+604,"Relationship Goals: How to Win at Dating, Marriage, and Sex",297,2,3,4.8,21311,12.92
+605,Rework,298,2,6,4.5,5996,13.99
+606,Rich Dad Poor Dad: What the Rich Teach Their Kids About Money That the Poor and Middle Class Do Not!,299,2,4,4.7,94095,9.71
+607,"Rosie Revere, Engineer (The Questioneers)",301,2,3,4.9,6386,12.18
+608,SI-COLOGY 1: Tales and Wisdom from Duck Dynasty's Favorite Uncle,303,2,5,4.7,2029,8.24
+609,"Salt, Fat, Acid, Heat: Mastering the Elements of Good Cooking",305,2,3,4.8,20620,16.65
+610,Sapiens: A Brief History of Humankind,307,2,3,4.6,47768,15.5
+611,Sapiens: A Brief History of Humankind,308,2,4,4.6,65787,22.49
+612,"School Zone - Big Preschool Workbook - 320 Pages, Ages 3 to 5, Colors, Shapes, Numbers, Early Math, Alphabet, Pre-Writing, Phonics, Following Directions, and More (School Zone Big Workbook Series)",310,2,2,4.8,66846,5.99
+613,"School Zone - Multiplication 0-12 Flash Cards - Ages 8+, 3rd Grade, 4th Grade, Elementary Math, Multiplication Facts, Common Core, and More",310,2,5,4.7,26014,2.67
+614,"Self-Love Workbook for Women: Release Self-Doubt, Build Self-Compassion, and Embrace Who You Are (Self-Help Workbooks for Women)",311,2,2,4.7,16024,9.59
+615,Sh*t My Dad Says,312,2,6,4.7,1781,14.99
+616,She Persisted: 13 American Women Who Changed the World,313,2,3,4.8,3262,10.4
+617,Ship of Fools: How a Selfish Ruling Class Is Bringing America to the Brink of Revolution,314,2,1,4.8,6919,12.5
+618,Shred: The Revolutionary Diet: 6 Weeks 4 Inches 2 Sizes,315,2,1,4.1,3106,15.95
+619,Simply Keto: A Practical Approach to Health & Weight Loss with 100+ Easy Low-Carb Recipes,316,2,5,4.6,9484,15.9
+620,So You Want to Talk About Race,317,2,4,4.7,12313,11.48
+621,Spoken from the Heart,319,2,1,4.6,668,12.6
+622,Start with Why: How Great Leaders Inspire Everyone to Take Action,321,2,6,4.6,25652,12.87
+623,"Stop Living In This Land, Go To The Everlasting World Of Happiness, Live There Forever",323,2,6,3.8,50,22.97
+624,"Strengths Based Leadership: Great Leaders, Teams, and Why People Follow",325,2,6,4.5,2349,15.64
+625,"Super Freakonomics: Global Cooling, Patriotic Prostitutes, and Why Suicide Bombers Should Buy Life Insurance",326,2,5,4.6,2373,17.54
+626,Switch: How to Change Things When Change Is Hard,327,2,4,4.6,3912,16.99
+627,Teach Like a Champion: 49 Techniques that Put Students on the Path to College,328,2,2,4.5,860,22.99
+628,The 17 Day Diet: A Doctor's Plan Designed for Rapid Results,329,2,4,4.3,3104,16.97
+629,"The 4 Hour Body: An Uncommon Guide to Rapid Fat Loss, Incredible Sex and Becoming Superhuman",330,2,4,4.4,6580,15.96
+630,"The 4-Hour Chef: The Simple Path to Cooking Like a Pro, Learning Anything, and Living the Good Life",330,2,4,4.5,2827,19.87
+631,"The 4-Hour Workweek: Escape 9-5, Live Anywhere, and Join the New Rich",330,2,3,4.5,18929,13.39
+632,"Tools Of Titans: The Tactics, Routines, and Habits of Billionaires, Icons, and World-Class Performers",330,2,7,4.7,7920,20.06
+633,The 48 Laws of Power,331,2,2,4.7,52408,11.6
+634,The 5 Love Languages: The Secret to Love That Lasts,332,2,1,4.7,7012,23.99
+635,The 5 Love Languages: The Secret to Love that Lasts,332,2,4,4.8,69866,7.57
+636,The Five Love Languages: How to Express Heartfelt Commitment to Your Mate,332,2,3,4.6,886,14.72
+637,The 5000 Year Leap,333,2,7,4.8,2565,16.6
+638,The 7 Habits of Highly Effective People: Powerful Lessons in Personal Change,334,2,2,4.65,5432,18.99
+639,The 7 Habits of Highly Effective Teens: The Ultimate Teenage Success Guide,335,2,5,4.6,11732,15.98
+640,The Amateur,337,2,1,4.5,2707,9.6
+641,The Belly Fat Cure: Discover the New Carb Swap Systemâ„¢ and Lose 4 to 9 lbs. Every Week,339,2,5,4.1,1071,35.3
+642,The Big Book of Silly Jokes for Kids,340,2,3,4.7,20572,5.99
+643,"The Blood Sugar Solution: The UltraHealthy Program for Losing Weight, Preventing Disease, and Feeling Great Now!",341,2,3,4.3,2489,13.95
+644,"The Body Keeps the Score: Brain, Mind, and Body in the Healing of Trauma",342,2,2,4.8,55928,11.4
+645,The Book of Awakening: Having the Life You Want by Being Present to the Life You Have,344,2,2,4.7,3959,15.5
+646,The Book of Basketball: The NBA According to The Sports Guy,345,2,3,4.7,1387,25.0
+647,The Boys in the Boat: Nine Americans and Their Epic Quest for Gold at the 1936 Berlin Olympics,348,2,3,4.8,31128,14.03
+648,"The Bully Pulpit: Theodore Roosevelt, William Howard Taft, and the Golden Age of Journalism",349,2,7,4.6,2638,22.07
+649,"The Care and Keeping of You: The Body Book for Younger Girls, Revised Edition (American Girl Library)",350,2,4,4.8,24551,9.48
+650,"The China Study: The Most Comprehensive Study of Nutrition Ever Conducted And the Startling Implications for Diet, Weight Loss, And Long-term Health",353,2,1,4.7,5331,24.0
+651,The Complete Cookbook for Young Chefs: 100+ Recipes that You'll Love to Cook and Eat,354,2,7,4.8,19242,13.0
+652,The Complete Ketogenic Diet for Beginners: Your Essential Guide to Living the Keto Lifestyle,355,2,6,4.3,28721,6.98
+653,The Constitution of the United States,356,2,6,4.9,5802,1.5
+654,The Daily Show with Jon Stewart Presents Earth (The Book): A Visitor's Guide to the Human Race,358,2,1,4.5,576,12.89
+655,"The Easy 5-Ingredient Ketogenic Diet Cookbook: Low-Carb, High-Fat Recipes for Busy People on the Keto Diet",360,2,6,4.4,15796,8.94
+656,The End of Overeating: Taking Control of the Insatiable American Appetite,362,2,7,4.3,956,14.95
+657,"The Everything Kids' Science Experiments Book: Boil Ice, Float Water, Measure Gravity-Challenge the World Around You!",363,2,5,4.6,6281,7.5
+658,"The FastDiet: Lose Weight, Stay Healthy, and Live Longer with the Simple Secret of Intermittent Fasting",364,2,5,4.3,11176,13.32
+659,"The Five Dysfunctions of a Team: A Leadership Fable, 20th Anniversary Edition",365,2,7,4.6,6283,20.72
+660,The Food Lab: Better Home Cooking Through Science,366,2,4,4.9,9022,27.99
+661,The Four Agreements: A Practical Guide to Personal Freedom (A Toltec Wisdom Book),367,2,6,4.7,86676,7.74
+662,The Glass Castle: A Memoir (book),372,2,6,4.6,19006,12.06
+663,The Great Gatsby: The Only Authorized Edition,376,2,4,4.5,18656,6.79
+664,The Greater Journey: Americans in Paris,377,2,6,4.5,1694,25.41
+665,The Pioneers: The Heroic Story of the Settlers Who Brought the American Ideal West,377,2,4,4.4,7648,13.98
+666,The Wright Brothers,377,2,3,4.7,7924,14.5
+667,The Happy in a Hurry Cookbook: 100-Plus Fast and Easy New Recipes That Taste Like Home (The Happy Cookbook Series),380,2,1,4.6,15967,13.69
+668,The Immortal Life of Henrietta Lacks,384,2,2,4.7,16936,12.62
+669,The Instant Pot Electric Pressure Cooker Cookbook: Easy Recipes for Fast & Healthy Meals,385,2,1,4.4,12578,8.97
+670,The Intelligent Investor Rev Ed.: The Definitive Book on Value Investing,386,2,3,4.7,39269,14.29
+671,The Jesus Storybook Bible: Every Story Whispers His Name,390,2,4,4.9,11859,15.79
+672,"The Kind Diet: A Simple Guide to Feeling Great, Losing Weight, and Saving the Planet",391,2,1,4.5,1572,18.93
+673,The Last Lecture,394,2,2,4.7,5899,14.95
+674,The Lego Ideas Book: Unlock Your Imagination,397,2,6,4.5,9887,12.8
+675,The Life-Changing Magic of Tidying Up: The Japanese Art of Decluttering and Organizing,398,2,7,4.5,28111,8.32
+676,The Love Dare,399,2,4,4.8,3298,11.78
+677,The Magnolia Story,400,2,3,4.8,10133,12.07
+678,The Mamba Mentality: How I Play,401,2,7,4.9,23654,16.0
+679,The Meaning of Marriage: Facing the Complexities of Commitment with the Wisdom of God,403,2,7,4.8,6212,20.26
+680,The Mueller Report,405,2,7,4.5,4086,9.63
+681,The Obesity Code - Unlocking the Secrets of Weight Loss (Book 1),406,2,7,4.6,25528,16.95
+682,The Official Guide for GMAT Review,407,2,5,4.4,303,39.99
+683,The Official SAT Study Guide,408,2,4,4.42,1708,34.77
+684,"The Official SAT Study Guide, 2016 Edition",408,2,6,4.4,1089,9.09
+685,The Official SAT Study Guide: For the New SAT (tm),408,2,1,4.5,267,6.21
+686,The Passage of Power: The Years of Lyndon Johnson,413,2,5,4.8,1511,26.43
+687,"The Pioneer Woman Cooks: Dinnertime - Comfort Classics, Freezer Food, 16-minute Meals, and Other Delicious Ways to Solve Supper",415,2,2,4.8,8083,14.44
+688,The Pioneer Woman Cooks: Food from My Frontier,415,2,2,4.8,4667,13.32
+689,The Pioneer Woman Cooks: Recipes from an Accidental Country Girl,415,2,1,4.8,5477,14.52
+690,"The Pioneer Woman Cooksâ€•A Year of Holidays: 140 Step-by-Step Recipes for Simple, Scrumptious Celebrations",415,2,4,4.8,4883,14.39
+691,"The Pioneer Woman Cooksâ€•Come and Get It!: Simple, Scrumptious Recipes for Crazy Busy Lives",415,2,5,4.8,4803,16.05
+692,"The Plant Paradox Cookbook: 100 Delicious Recipes to Help You Lose Weight, Heal Your Gut, and Live Lectin-Free (The Plant Paradox, 2)",416,2,4,4.4,8375,20.49
+693,"The Plant Paradox: The Hidden Dangers in ""Healthy"" Foods That Cause Disease and Weight Gain (The Plant Paradox, 1)",416,2,5,4.4,14283,13.79
+694,The Power of Habit: Why We Do What We Do in Life and Business,418,2,4,4.7,22727,19.19
+695,The Power of Now: A Guide to Spiritual Enlightenment,419,2,4,4.7,42799,7.51
+696,The Real ACT Prep Guide,420,2,4,4.4,804,10.71
+697,"The Real Anthony Fauci: Bill Gates, Big Pharma, and the Global War on Democracy and Public Health (Childrenâ€™s Health Defense)",421,2,5,4.8,21151,19.42
+698,The Reason I Jump: The Inner Voice of a Thirteen-Year-Old Boy with Autism,422,2,5,4.7,7514,16.39
+699,The Road Back to You: An Enneagram Journey to Self-Discovery,423,2,4,4.7,10495,11.99
+700,The Road to Character,424,2,5,4.4,3074,12.99
+701,"The Social Animal: The Hidden Sources of Love, Character, and Achievement",424,2,4,4.5,865,14.52
+702,"The Road to Serfdom: Text and Documents--The Definitive Edition (The Collected Works of F. A. Hayek, Volume 2)",425,2,5,4.7,2406,17.0
+703,The Room Where It Happened: A White House Memoir,426,2,2,4.3,49573,14.75
+704,The Russia Hoax: The Illicit Scheme to Clear Hillary Clinton and Frame Donald Trump,427,2,2,4.8,4750,14.35
+705,The Signal and the Noise: Why So Many Predictions Fail-But Some Don't,430,2,2,4.5,1939,18.46
+706,"The Skinnytaste Cookbook: Light on Calories, Big on Flavor",432,2,4,4.7,8256,17.69
+707,The Smitten Kitchen Cookbook: Recipes and Wisdom from an Obsessive Home Cook,433,2,6,4.7,1834,17.14
+708,The Step-by-Step Instant Pot Cookbook: 100 Simple Recipes for Spectacular Results -- with Photographs of Every Step (Step-by-Step Instant Pot Cookbooks),435,2,7,4.7,30581,11.94
+709,The Storyteller: Tales of Life and Music,436,2,6,4.8,26999,17.99
+710,The Subtle Art of Not Giving a F*ck: A Counterintuitive Approach to Living a Good Life,437,2,4,4.6,80328,14.35
+711,The Total Money Makeover: Classic Edition: A Proven Plan for Financial Fitness,440,2,7,4.7,24427,11.88
+712,"The Truth About COVID-19: Exposing The Great Reset, Lockdowns, Vaccine Passports, and the New Normal",441,2,7,4.8,7246,7.59
+713,The Try Not to Laugh Challenge - Would Your Rather? - EWW Edition,442,2,1,4.6,16760,6.99
+714,The Whole30 Cookbook: 150 Delicious and Totally Compliant Recipes to Help You Succeed with the Whole30 and Beyond,449,2,7,4.6,2767,13.99
+715,The Whole30: The 30-Day Guide to Total Health and Food Freedom,449,2,4,4.6,15546,14.68
+716,The Wisdom of Sundays: Life-Changing Insights from Super Soul Conversations,450,2,3,4.7,2494,12.49
+717,"What Happened to You?: Conversations on Trauma, Resilience, and Healing",450,2,6,4.7,12144,14.49
+718,The Women of the Bible Speak: The Wisdom of 16 Women and Their Lessons for Today,452,2,3,4.8,12288,14.95
+719,The Yankee Years,455,2,5,4.6,425,13.2
+720,There's No Place Like Space: All About Our Solar System (Cat in the Hat's Learning Library),457,2,3,4.8,24728,5.98
+721,Thing Explainer: Complicated Stuff in Simple Words,459,2,2,4.6,3834,22.49
+722,What If?: Serious Scientific Answers to Absurd Hypothetical Questions,459,2,7,4.7,18840,13.3
+723,"Things That Matter: Three Decades of Passions, Pastimes and Politics [Deckled Edge]",460,2,5,4.7,7789,11.87
+724,Think Again: The Power of Knowing What You Don't Know,461,2,2,4.6,12028,16.75
+725,Think and Grow Rich: The Landmark Bestseller Now Revised and Updated for the 21st Century (Think and Grow Rich Series),462,2,4,4.7,79872,7.49
+726,"Thinking, Fast and Slow",463,2,1,4.6,29732,16.32
+727,Thomas Jefferson: The Art of Power,465,2,4,4.6,2922,17.65
+728,Three Cups of Tea: One Man's Journey to Change the World... One Child at a Time (Young Reader's Edition),466,2,4,4.5,312,9.99
+729,Three Cups of Tea: One Man's Mission to Promote Peace - One School at a Time,467,2,2,4.4,3497,11.49
+730,Through My Eyes,468,2,3,4.7,1003,8.93
+731,Thug Kitchen: The Official Cookbook: Eat Like You Give a F*ck (Thug Kitchen Cookbooks),469,2,3,4.6,14418,25.99
+732,Tina Fey: Bossypants,470,2,4,4.3,8169,10.28
+733,"To Heaven and Back: A Doctor's Extraordinary Account of Her Death, Heaven, Angels, and Life Again: A True Story",471,2,4,4.5,4826,9.29
+734,Too Much and Never Enough: How My Family Created the World's Most Dangerous Man,472,2,5,4.6,102078,12.93
+735,True Compass: A Memoir,473,2,1,4.5,509,13.98
+736,"Unbroken: A World War II Story of Survival, Resilience, and Redemption",475,2,5,4.8,33629,14.04
+737,Unicorn Coloring Book: For Kids Ages 4-8 (US Edition) (Silly Bear Coloring Books),476,2,5,4.8,20061,4.99
+738,Untamed,477,2,5,4.6,53688,14.89
+739,What Happened,482,2,6,4.6,6911,9.99
+740,What to Expect When You're Expecting,484,2,6,4.8,29389,15.64
+741,"Wheat Belly Cookbook: 150 Recipes to Help You Lose the Wheat, Lose the Weight, and Find Your Path Back to Health",485,2,2,4.4,2277,19.59
+742,"Wheat Belly: Lose the Wheat, Lose the Weight, and Find Your Path Back to Health",485,2,1,4.4,8638,13.96
+743,When Breath Becomes Air,486,2,4,4.8,29336,12.77
+744,Where Is Baby's Belly Button? A Lift-the-Flap Book,488,2,5,4.8,12738,4.98
+745,"Whiskey in a Teacup: What Growing Up in the South Taught Me About Life, Love, and Baking Biscuits",492,2,3,4.7,4743,15.74
+746,White Fragility: Why It's So Hard for White People to Talk About Racism,493,2,2,4.5,39920,8.15
+747,Whose Boat Is This Boat?: Comments That Don't Help in the Aftermath of a Hurricane,495,2,1,4.6,9935,13.49
+748,Wild: From Lost to Found on the Pacific Crest Trail,496,2,7,4.5,23549,18.24
+749,Will,497,2,6,4.8,21401,16.69
+750,Women Food and God: An Unexpected Path to Almost Everything,498,2,3,4.4,1967,13.92
+751,Yes Please,500,2,6,4.3,5531,15.99
+752,You Are a Badass: How to Stop Doubting Your Greatness and Start Living an Awesome Life,501,2,3,4.7,35414,8.45
+753,ZEALOT: The Life and Times of Jesus of Nazareth,502,2,1,4.4,7011,16.5
+754,"Adult Coloring Book Designs: Stress Relief Coloring Book: Garden Designs, Mandalas, Animals, and Paisley Patterns Paperback",24,3,7,4.5,3113,8.99
+755,"Moleskine Classic Notebook, Hard Cover, Large (5"" x 8.25"") Ruled/Lined, Black, 240 Pages",255,3,3,4.8,22268,20.61

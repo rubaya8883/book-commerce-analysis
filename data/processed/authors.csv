@@ -1,0 +1,503 @@
+author_id,author_name
+1,George Orwell
+2,JJ Smith
+3,Stephen King
+4,Jordan B. Peterson
+5,Haruki Murakami
+6,George W. Bush
+7,National Kids
+8,Bill O'Reilly
+9,George R. R. Martin
+10,Frank Berrios
+11,Amor Towles
+12,Project Management Institute
+13,James Comey
+14,Linda Sue Park
+15,Fredrik Backman
+16,Robert Jordan
+17,Larry Schweikart
+18,Barack Obama
+19,Jaycee Dugard
+20,John Grisham
+21,Jennifer Egan
+22,Madeleine L'Engle
+23,Steve Harvey
+24,Adult Coloring Book Designs
+25,Blue Star Coloring
+26,Coloring Books for Adults
+27,Danielle Walker
+28,Jenson William
+29,Al Franken
+30,Ron Chernow
+31,Anthony Doerr
+32,Veronica Roth
+33,Stephen Colbert
+34,Ben Carson  M.D.
+35,Vince Flynn
+36,Jeanine Cummins
+37,Mark R. Levin
+38,Chris Kyle
+39,Diana Gabaldon
+40,Khaled Hosseini
+41,Glenn Beck
+42,Jeff Hertzberg
+43,Neil deGrasse Tyson
+44,Ayn Rand
+45,Brené Brown
+46,James Clear
+47,Mark Twain
+48,Crystal Chatterton
+49,DK
+50,Angie Grace
+51,Sylvia Day
+52,Ina Garten
+53,Michelle Obama
+54,Kelly Starrett
+55,Lisa Wingate
+56,Katherine Boo
+57,Atul Gawande
+58,Mark Sullivan
+59,Ta-Nehisi Coates
+60,Liane Moriarty
+61,Jeff Kinney
+62,Candace Owens
+63,Malcolm Gladwell
+64,Rachel Maddow
+65,Michael Lewis
+66,Bruce Springsteen
+67,Christopher McDougall
+68,Stephenie Meyer
+69,Hilary Mantel
+70,Bill Martin Jr.
+71,Sharon Jones
+72,Amanda Gorman
+73,Sasha O'Hara
+74,David Goggins
+75,Thomas Piketty
+76,Brighter Child
+77,Isabel Wilkerson
+78,Suzanne Collins
+79,Daniel G. Amen
+80,Chelsea Handler
+81,Stacy Schiff
+82,David Mitchell
+83,"Lifetime Television,"
+84,Chrissy Teigen
+85,Francis Chan
+86,Kevin Kwan
+87,Valentina Harper
+88,Marjorie Sarnat
+89,Gary J. Byrne
+90,Kerry Patterson
+91,Karen Frazier
+92,Michelle Malkin
+93,Abraham Verghese
+94,Wizards RPG
+95,Dungeons & Dragons
+96,Brené Brown
+97,Charlaine Harris
+98,Erik Larson
+99,Rod Campbell
+100,Jay-Z
+101,Tony Hsieh
+102,Lilt Kids Coloring Books
+103,American Psychiatric Association
+104,Zack Zombie
+105,M Prefontaine
+106,Michael Cohen
+107,Zhi Gang Sha Dr.
+108,Zhi Gang Sha
+109,Dav Pilkey
+110,Marty Noble
+111,Dr. Seuss
+112,Adam Rubin
+113,Daniel H. Pink
+114,Frank Herbert
+115,Elizabeth Gilbert
+116,David Zinczenko
+117,Joel Fuhrman MD
+118,Tara Westover
+119,David Hodgson
+120,Gail Honeyman
+121,Travis Bradberry
+122,Johanna Basford
+123,Orson Scott Card
+124,Shel Silverstein
+125,Bob Goff
+126,Nicola Yoon
+127,Janet Evanovich
+128,Jocko Willink
+129,Ray Bradbury
+130,Ken Follett
+131,J.K. Rowling
+132,Bob Woodward
+133,Priscilla Shirer
+134,E L James
+135,Michael Wolff
+136,Roger Priddy
+137,Deborah Schecter
+138,Scholastic Teacher Resources
+139,Michael Pollan
+140,Jen Hatmaker
+141,Del Sroufe
+142,Gene Stone
+143,Jonathan Franzen
+144,RH Disney
+145,Melissa Lagonegro
+146,John Heilemann
+147,George R.R. Martin
+148,Peter A. Lillback
+149,Brian Kilmeade
+150,Jennie Allen
+151,Laurence J. Kotlikoff
+152,David Allen
+153,Giles Andreae
+154,Rachel Hollis
+155,Lin-Manuel Miranda
+156,Harper Lee
+157,Adam Mansbach
+158,Sarah Palin
+159,Gillian Flynn
+160,Pretty Simple Press
+161,Thaneeya McArdle
+162,Jim Collins
+163,Margaret Wise Brown
+164,Sherri Duskey Rinker
+165,David Perlmutter MD
+166,Matthew McConaughey
+167,Angela Duckworth
+168,Suzanne Lang
+169,Sam McBratney
+170,Guinness World Records
+171,Raina Telgemeier
+172,Nicholas D. Kristof
+173,Nora Roberts
+174,Phil Robertson
+175,Scholastic
+176,J. K. Rowling
+177,Mr. Jim Kay
+178,Todd Burpo
+179,Anne Lamott
+180,J. D. Vance
+181,Joanna Gaines
+182,Jamie Ford
+183,Ibram X. Kendi
+184,Adam Wallace
+185,Dr. Nicole LePera
+186,Dan Green
+187,The Oatmeal
+188,Dale Carnegie
+189,Howard Stern
+190,"Ph.D., Katie Stokes, M.Ed.,"
+191,Brandon Stanton
+192,Lisa Lillien
+193,Allie Brosh
+194,Hopscotch Girls
+195,Malala Yousafzai
+196,Amelia Hepworth
+197,Hoda Kotb
+198,James Patterson
+199,Gwyneth Paltrow
+200,Ann Whitford Paul
+201,Gayle Forman
+202,Eric Larson
+203,Dan Brown
+204,Christopher Paolini
+205,Ali Maffucci
+206,Jennifer Smith
+207,Colleen Hoover
+208,Marilyn Sadler
+209,Lysa TerKeurst
+210,Jacqueline Kennedy
+211,Yotam Ottolenghi
+212,Sarah Young
+213,Joshua Weissman
+214,Bryan Stevenson
+215,Kaplan
+216,Sanjay Gupta M.D.
+217,David Grann
+218,Anthony Bourdain
+219,Rob Elliott
+220,DK Publishing
+221,Jill Twiss
+222,Sheryl Sandberg
+223,Modern Kid Press
+224,Walter Isaacson
+225,Monica Sweeney
+226,Colum McCann
+227,Paper Peony Press
+228,Keith Richards
+229,Phil McGraw
+230,Martha Hall Kelly
+231,Chris Cleave
+232,Alice Schertle
+233,Celeste Ng
+234,Sean Hannity
+235,Anna Dewdney
+236,John Green
+237,William Golding
+238,Rob Bell
+239,Robert Munsch
+240,Tony Robbins
+241,Mary Pope Osborne
+242,Rick Riordan
+243,Admiral William H. McRaven
+244,Viktor E. Frankl
+245,Jillian Michaels
+246,Julia Child
+247,Jojo Moyes
+248,Elton John
+249,Anthony William
+250,Rupi Kaur
+251,Adam Gasiewski
+252,Carol S. Dweck
+253,Stephanie Milton
+254,Ransom Riggs
+255,Moleskine Store
+256,Joshua Foer
+257,Crystal Radke
+258,Wonder House Books
+259,Tanya Emelyanova
+260,Hall H Pearson Education
+261,Alberta Hutchinson
+262,Crispin Boyer
+263,Amy Shields
+264,Elie Wiesel
+265,Mark Owen
+266,Neil Gaiman
+267,Gallup
+268,Pete Souza
+269,Nick J. Tate
+270,John Steinbeck
+271,Elizabeth Strout
+272,Timothy Snyder
+273,Ann Voskamp
+274,Andre Agassi
+275,Christina Baker Kline
+276,Naomi Kleinberg
+277,Workman Publishing
+278,Emily Henry
+279,Andrew Kipple
+280,Michael Crichton
+281,Leslie Patricelli
+282,Diane Sanfilippo
+283,Shannon Roberts
+284,Herve Tullet
+285,Caldwell B. Esselstyn Jr.
+286,Jane Austen
+287,Ray Dalio
+288,Andy Weir
+289,Eben Alexander
+290,American Psychological Association
+291,Golden Books
+292,Sapphire
+293,Susan Cain
+294,Darlene Schacht
+295,David Platt
+296,Ernest Cline
+297,Michael Todd
+298,Jason Fried
+299,Robert T. Kiyosaki
+300,Emma Donoghue
+301,Andrea Beaty
+302,Rush Limbaugh
+303,Si Robertson
+304,Nicholas Sparks
+305,Samin Nosrat
+306,Ron Hall
+307,Yuval Harari
+308,Yuval Noah Harari
+309,Tatiana de Rosnay
+310,School Zone
+311,Megan Logan MSW  LCSW
+312,Justin Halpern
+313,Chelsea Clinton
+314,Tucker Carlson
+315,Ian K. Smith M.D.
+316,Suzanne Ryan
+317,Ijeoma Oluo
+318,Pat Conroy
+319,Laura Bush
+320,David Sedaris
+321,Simon Sinek
+322,Ann Patchett
+323,Woo Myung
+324,Nathan W. Pyle
+325,Tom Rath
+326,Steven D. Levitt
+327,Chip Heath
+328,Doug Lemov
+329,Mike Moreno
+330,Timothy Ferriss
+331,Robert Greene
+332,Gary Chapman
+333,W. Cleon Skousen
+334,Stephen R. Covey
+335,Sean Covey
+336,Paulo Coelho
+337,Edward Klein
+338,Garth Stein
+339,Jorge Cruise
+340,Carole P. Roman
+341,Mark Hyman M.D.
+342,Bessel van der Kolk M.D.
+343,Markus Zusak
+344,Mark Nepo
+345,Bill Simmons
+346,B. J. Novak
+347,Charlie Mackesy
+348,Daniel James Brown
+349,Doris Kearns Goodwin
+350,Valorie Schaefer
+351,J. D. Salinger
+352,J.D. Salinger
+353,Thomas Campbell
+354,America's Test Kitchen Kids
+355,Amy Ramos
+356,Delegates of the Constitutional Convention
+357,Robert Galbraith
+358,Jon Stewart
+359,Drew Daywalt
+360,Jen Fisch
+361,Muriel Barbery
+362,David Kessler
+363,Tom Robinson
+364,Dr Dr Michael Mosley
+365,Patrick Lencioni
+366,J. Kenji López-Alt
+367,Don Miguel Ruiz
+368,Kristin Hannah
+369,Stieg Larsson
+370,Paula Hawkins
+371,Lois Lowry
+372,Jeannette Walls
+373,Sandra Boynton
+374,Donna Tartt
+375,Stephen Hawking
+376,F. Scott Fitzgerald
+377,David McCullough
+378,Mary Ann Shaffer
+379,Margaret Atwood
+380,Steve Doocy
+381,Jonathan Cahn
+382,Angie Thomas
+383,Kathryn Stockett
+384,Rebecca Skloot
+385,Laurel Randolph
+386,Benjamin Graham
+387,Brian Selznick
+388,Sue Monk Kidd
+389,V. E. Schwab
+390,Sally Lloyd-Jones
+391,Alicia Silverstone
+392,Barbara Kingsolver
+393,Jean M. Auel
+394,Randy Pausch
+395,Laura Dave
+396,Patrick Thorpe
+397,Daniel Lipkowitz
+398,Marie Kondō
+399,Stephen Kendrick
+400,Chip Gaines
+401,Kobe Bryant
+402,James Dashner
+403,Timothy Keller
+404,Matt Haig
+405,The Washington Post
+406,Dr. Jason Fung
+407,GMAC (Graduate Management Admission Council)
+408,The College Board
+409,Katherine Applegate
+410,S. E. Hinton
+411,Richard Powers
+412,Paula McLain
+413,Robert A. Caro
+414,Stephen Chbosky
+415,Ree Drummond
+416,Dr. Steven R Gundry  MD
+417,Deborah Diesen
+418,Charles Duhigg
+419,Eckhart Tolle
+420,ACT
+421,Robert F. Kennedy Jr.
+422,Naoki Higashida
+423,Ian Morgan Cron
+424,David Brooks
+425,F. A. Hayek
+426,John Bolton
+427,Gregg Jarrett
+428,Taylor Jenkins Reid
+429,William P. Young
+430,Nate Silver
+431,Alex Michaelides
+432,Gina Homolka
+433,Deb Perelman
+434,Madeline Miller
+435,Jeffrey Eisner
+436,Dave Grohl
+437,Mark Manson
+438,Heather Morris
+439,Audrey Niffenegger
+440,Dave Ramsey
+441,Doctor Joseph Mercola
+442,Crazy Corey
+443,Colson Whitehead
+444,Dinah Bucholz
+445,Brit Bennett
+446,Eric Carle
+447,Robert Kirkman
+448,Aravind Adiga
+449,Melissa Hartwig Urban
+450,Oprah Winfrey
+451,A. J. Finn
+452,Shannon Bream
+453,Emily Winfield Martin
+454,Craig Smith
+455,Joe Torre
+456,Lisa Jewell
+457,Tish Rabe
+458,Adam Silvera
+459,Randall Munroe
+460,Charles Krauthammer
+461,Adam Grant
+462,Napoleon Hill
+463,Daniel Kahneman
+464,Jay Asher
+465,Jon Meacham
+466,Sarah Thomson
+467,Greg Mortenson
+468,Tim Tebow
+469,Thug Kitchen
+470,Tina Fey
+471,Mary C. Neal
+472,Mary L. Trump Ph.D.
+473,Edward M. Kennedy
+474,Sue Grafton
+475,Laura Hillenbrand
+476,Silly Bear
+477,Glennon Doyle
+478,Conor Riordan
+479,Alan Moore
+480,Sara Gruen
+481,E. Lockhart
+482,Hillary Rodham Clinton
+483,Adir Levy
+484,Heidi Murkoff
+485,William Davis
+486,Paul Kalanithi
+487,Brianna Caplan Sayres
+488,Karen Katz
+489,Delia Owens
+490,Maurice Sendak
+491,Eric Hill
+492,Reese Witherspoon
+493,Dr. Robin DiAngelo
+494,Spencer Johnson
+495,The Staff of The Late Show with Stephen Colbert
+496,Cheryl Strayed
+497,Will Smith
+498,Geneen Roth
+499,R. J. Palacio
+500,Amy Poehler
+501,Jen Sincero
+502,Reza Aslan
